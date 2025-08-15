@@ -1,0 +1,1214 @@
+INFO 2025-07-07 22:34:33,415 autoreload 14168 10504 Watching for file changes with StatReloader
+WARNING 2025-07-07 22:34:37,597 log 14168 10216 Not Found: /
+WARNING 2025-07-07 22:34:37,599 basehttp 14168 10216 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-07 22:34:45,109 log 14168 13612 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 22:34:45,112 basehttp 14168 13612 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+WARNING 2025-07-07 22:41:19,619 log 14168 14612 Not Found: /
+WARNING 2025-07-07 22:41:19,621 basehttp 14168 14612 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-07 22:41:19,677 log 14168 14612 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 22:41:19,678 basehttp 14168 14612 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+INFO 2025-07-07 22:41:43,912 autoreload 14168 10504 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-07-07 22:41:44,855 autoreload 15172 15124 Watching for file changes with StatReloader
+INFO 2025-07-07 22:42:02,109 autoreload 15172 15124 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-07-07 22:42:03,090 autoreload 7272 6404 Watching for file changes with StatReloader
+WARNING 2025-07-07 22:42:08,838 log 7272 2780 Not Found: /
+WARNING 2025-07-07 22:42:08,840 basehttp 7272 2780 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-07 22:42:15,585 log 7272 2780 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 22:42:15,587 basehttp 7272 2780 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+INFO 2025-07-07 22:42:43,805 autoreload 7272 6404 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-07-07 22:42:44,770 autoreload 3704 4456 Watching for file changes with StatReloader
+INFO 2025-07-07 22:42:49,884 autoreload 3704 4456 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-07-07 22:42:50,882 autoreload 3180 15080 Watching for file changes with StatReloader
+WARNING 2025-07-07 22:43:06,337 log 3180 6476 Not Found: /
+WARNING 2025-07-07 22:43:06,338 basehttp 3180 6476 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-07 22:43:13,306 log 3180 6476 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 22:43:13,307 basehttp 3180 6476 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+WARNING 2025-07-07 22:43:20,077 log 3180 6476 Forbidden: /api/student-admission/
+WARNING 2025-07-07 22:43:20,083 basehttp 3180 6476 "GET /api/student-admission/ HTTP/1.1" 403 58
+WARNING 2025-07-07 22:43:20,147 log 3180 6476 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 22:43:20,148 basehttp 3180 6476 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+INFO 2025-07-07 22:43:37,007 autoreload 3180 15080 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-07-07 22:52:04,315 autoreload 15172 7612 Watching for file changes with StatReloader
+WARNING 2025-07-07 22:52:07,449 log 15172 824 Not Found: /
+WARNING 2025-07-07 22:52:07,450 basehttp 15172 824 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-07 22:52:15,591 log 15172 15232 Forbidden: /api/student-admission/
+WARNING 2025-07-07 22:52:15,598 basehttp 15172 15232 "GET /api/student-admission/ HTTP/1.1" 403 58
+WARNING 2025-07-07 22:52:16,557 log 15172 15232 Forbidden: /api/student-admission/
+WARNING 2025-07-07 22:52:16,558 basehttp 15172 15232 "GET /api/student-admission/ HTTP/1.1" 403 58
+WARNING 2025-07-07 22:54:49,111 log 15172 8928 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 22:54:49,112 basehttp 15172 8928 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+INFO 2025-07-07 23:00:07,494 autoreload 15172 7612 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-07 23:00:08,652 autoreload 964 4828 Watching for file changes with StatReloader
+INFO 2025-07-07 23:00:11,257 autoreload 964 4828 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-07 23:00:12,140 autoreload 13988 9632 Watching for file changes with StatReloader
+INFO 2025-07-07 23:00:21,557 autoreload 13988 9632 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-07 23:00:22,487 autoreload 11092 3176 Watching for file changes with StatReloader
+INFO 2025-07-07 23:00:24,381 autoreload 11092 3176 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-07 23:00:25,317 autoreload 4740 1628 Watching for file changes with StatReloader
+WARNING 2025-07-07 23:00:53,747 log 4740 14428 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-07 23:00:53,748 basehttp 4740 14428 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-07 23:00:53,801 log 4740 14428 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 23:00:53,802 basehttp 4740 14428 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+WARNING 2025-07-07 23:01:12,580 log 4740 972 Not Found: /
+WARNING 2025-07-07 23:01:12,604 basehttp 4740 972 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-07 23:01:20,323 log 4740 14964 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-07 23:01:20,327 basehttp 4740 14964 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-07 23:01:21,261 log 4740 14964 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-07 23:01:21,262 basehttp 4740 14964 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-07 23:01:26,290 log 4740 14964 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-07 23:01:26,294 basehttp 4740 14964 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+INFO 2025-07-07 23:04:44,000 autoreload 4740 1628 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-07-08 09:30:50,734 autoreload 12368 9776 Watching for file changes with StatReloader
+WARNING 2025-07-08 09:30:56,465 log 12368 12436 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-08 09:30:56,466 basehttp 12368 12436 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-08 09:31:02,457 log 12368 12436 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-08 09:31:02,458 basehttp 12368 12436 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2481
+INFO 2025-07-11 18:26:54,129 autoreload 588 9000 Watching for file changes with StatReloader
+WARNING 2025-07-11 18:27:08,025 log 588 11344 Not Found: /
+WARNING 2025-07-11 18:27:08,026 basehttp 588 11344 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-11 18:27:08,129 log 588 11344 Not Found: /favicon.ico
+WARNING 2025-07-11 18:27:08,130 basehttp 588 11344 "GET /favicon.ico HTTP/1.1" 404 2370
+WARNING 2025-07-11 18:27:15,656 log 588 11344 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-11 18:27:15,658 basehttp 588 11344 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-11 18:27:16,803 log 588 11344 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-11 18:27:16,804 basehttp 588 11344 "GET /api/student-admission/ HTTP/1.1" 405 40
+INFO 2025-07-11 18:50:23,690 autoreload 588 9000 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-11 18:50:24,825 autoreload 9032 6664 Watching for file changes with StatReloader
+INFO 2025-07-11 18:50:48,078 autoreload 9032 6664 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-11 18:50:48,862 autoreload 12204 1792 Watching for file changes with StatReloader
+INFO 2025-07-11 18:50:50,608 autoreload 12204 1792 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-11 18:50:51,597 autoreload 7496 5436 Watching for file changes with StatReloader
+INFO 2025-07-11 18:55:37,313 autoreload 7496 5436 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-11 18:55:38,202 autoreload 8160 1792 Watching for file changes with StatReloader
+INFO 2025-07-11 18:55:52,067 autoreload 8160 1792 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-11 18:55:53,069 autoreload 4724 15040 Watching for file changes with StatReloader
+INFO 2025-07-12 19:24:48,484 autoreload 5496 4840 Watching for file changes with StatReloader
+INFO 2025-07-14 08:57:15,091 autoreload 3284 11596 Watching for file changes with StatReloader
+INFO 2025-07-14 08:58:28,215 autoreload 3284 11596 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 08:58:31,728 autoreload 13048 13052 Watching for file changes with StatReloader
+INFO 2025-07-14 08:58:40,748 autoreload 13048 13052 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-14 08:58:44,797 autoreload 12616 12336 Watching for file changes with StatReloader
+INFO 2025-07-14 09:08:56,494 autoreload 10040 6860 Watching for file changes with StatReloader
+INFO 2025-07-14 09:09:36,370 autoreload 10040 6860 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-14 09:09:38,267 autoreload 14628 2192 Watching for file changes with StatReloader
+INFO 2025-07-14 09:11:15,302 autoreload 14628 2192 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 09:11:16,227 autoreload 11220 14412 Watching for file changes with StatReloader
+INFO 2025-07-14 09:11:20,280 autoreload 11220 14412 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 09:11:21,151 autoreload 13328 1972 Watching for file changes with StatReloader
+INFO 2025-07-14 09:11:27,554 autoreload 13328 1972 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 09:11:28,455 autoreload 14156 14760 Watching for file changes with StatReloader
+INFO 2025-07-14 09:11:32,127 autoreload 14156 14760 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 09:11:32,891 autoreload 9496 15012 Watching for file changes with StatReloader
+INFO 2025-07-14 09:12:14,752 autoreload 9496 15012 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-07-14 09:12:16,469 autoreload 12292 11608 Watching for file changes with StatReloader
+WARNING 2025-07-14 09:12:25,898 log 12292 4228 Not Found: /
+WARNING 2025-07-14 09:12:25,901 basehttp 12292 4228 "GET / HTTP/1.1" 404 2319
+WARNING 2025-07-14 09:12:26,210 log 12292 4228 Not Found: /favicon.ico
+WARNING 2025-07-14 09:12:26,214 basehttp 12292 4228 "GET /favicon.ico HTTP/1.1" 404 2370
+WARNING 2025-07-14 09:12:32,757 log 12292 4228 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 09:12:32,759 basehttp 12292 4228 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-14 09:12:33,663 log 12292 4228 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 09:12:33,664 basehttp 12292 4228 "GET /api/student-admission/ HTTP/1.1" 405 40
+INFO 2025-07-14 21:48:50,326 autoreload 8224 8228 Watching for file changes with StatReloader
+INFO 2025-07-14 21:49:12,871 autoreload 8224 8228 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 21:49:13,724 autoreload 8304 7200 Watching for file changes with StatReloader
+INFO 2025-07-14 21:49:22,116 autoreload 8304 7200 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 21:49:22,969 autoreload 7248 2568 Watching for file changes with StatReloader
+INFO 2025-07-14 22:03:29,586 autoreload 7248 2568 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-07-14 22:03:30,521 autoreload 4408 5488 Watching for file changes with StatReloader
+INFO 2025-07-14 22:05:06,599 autoreload 4408 5488 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-14 22:05:07,482 autoreload 12404 356 Watching for file changes with StatReloader
+INFO 2025-07-14 22:05:11,418 autoreload 12404 356 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-14 22:05:12,365 autoreload 8440 12956 Watching for file changes with StatReloader
+INFO 2025-07-14 22:06:56,100 autoreload 8440 12956 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 22:06:56,996 autoreload 1884 12392 Watching for file changes with StatReloader
+INFO 2025-07-14 22:06:58,874 autoreload 1884 12392 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 22:06:59,802 autoreload 11616 12532 Watching for file changes with StatReloader
+INFO 2025-07-14 22:07:03,692 autoreload 11616 12532 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 22:07:04,462 autoreload 9640 2864 Watching for file changes with StatReloader
+INFO 2025-07-14 22:08:33,701 autoreload 9640 2864 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-07-14 22:08:34,591 autoreload 7740 2984 Watching for file changes with StatReloader
+INFO 2025-07-14 22:08:55,869 autoreload 7740 2984 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-07-14 22:08:56,828 autoreload 7200 5548 Watching for file changes with StatReloader
+INFO 2025-07-14 22:10:47,380 autoreload 7200 5548 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-07-14 22:10:48,431 autoreload 2148 8040 Watching for file changes with StatReloader
+INFO 2025-07-14 22:12:53,904 autoreload 2148 8040 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-07-14 22:12:54,879 autoreload 13144 5172 Watching for file changes with StatReloader
+INFO 2025-07-14 22:13:04,485 autoreload 13144 5172 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-07-14 22:13:05,445 autoreload 5244 6768 Watching for file changes with StatReloader
+INFO 2025-07-14 22:13:09,515 autoreload 5244 6768 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-07-14 22:13:10,525 autoreload 3876 6624 Watching for file changes with StatReloader
+WARNING 2025-07-14 22:13:13,416 log 3876 11696 Not Found: /
+WARNING 2025-07-14 22:13:13,418 basehttp 3876 11696 "GET / HTTP/1.1" 404 2301
+WARNING 2025-07-14 22:13:13,664 log 3876 11696 Not Found: /favicon.ico
+WARNING 2025-07-14 22:13:13,667 basehttp 3876 11696 "GET /favicon.ico HTTP/1.1" 404 2352
+WARNING 2025-07-14 22:13:22,881 log 3876 11696 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 22:13:22,889 basehttp 3876 11696 "GET /api/student-admission/ HTTP/1.1" 405 40
+INFO 2025-07-14 22:13:33,996 basehttp 3876 4840 "GET /api/staff-login HTTP/1.1" 301 0
+WARNING 2025-07-14 22:13:34,004 log 3876 8252 Method Not Allowed: /api/staff-login/
+WARNING 2025-07-14 22:13:34,005 basehttp 3876 8252 "GET /api/staff-login/ HTTP/1.1" 405 40
+INFO 2025-07-14 22:19:04,647 autoreload 3876 6624 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 22:19:05,910 autoreload 2800 8656 Watching for file changes with StatReloader
+INFO 2025-07-14 22:21:44,042 autoreload 2800 8656 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 22:21:45,090 autoreload 12580 13028 Watching for file changes with StatReloader
+INFO 2025-07-14 22:21:49,159 autoreload 12580 13028 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 22:21:50,300 autoreload 2760 11980 Watching for file changes with StatReloader
+INFO 2025-07-14 22:22:01,970 autoreload 2760 11980 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-07-14 22:22:02,945 autoreload 12956 8440 Watching for file changes with StatReloader
+INFO 2025-07-14 22:35:21,010 autoreload 5108 6960 Watching for file changes with StatReloader
+WARNING 2025-07-14 22:35:42,779 log 5108 5684 Not Found: /
+WARNING 2025-07-14 22:35:42,780 basehttp 5108 5684 "GET / HTTP/1.1" 404 2301
+INFO 2025-07-14 22:38:21,052 basehttp 5108 1764 "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+WARNING 2025-07-14 22:38:22,663 log 5108 1764 Unauthorized: /api/staff-login/
+WARNING 2025-07-14 22:38:22,664 basehttp 5108 1764 "POST /api/staff-login/ HTTP/1.1" 401 31
+WARNING 2025-07-14 22:40:02,466 log 5108 9184 Unauthorized: /api/staff-login/
+WARNING 2025-07-14 22:40:02,466 basehttp 5108 9184 "POST /api/staff-login/ HTTP/1.1" 401 31
+INFO 2025-07-14 22:49:01,071 basehttp 5108 12772 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-07-14 22:51:18,874 basehttp 5108 2908 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-07-14 22:55:45,097 basehttp 5108 1272 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-07-14 22:57:54,677 basehttp 5108 2660 "POST /api/staff-login/ HTTP/1.1" 200 133
+WARNING 2025-07-14 23:10:41,857 log 5108 8256 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 23:10:41,861 basehttp 5108 8256 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-14 23:10:48,460 log 5108 8256 Method Not Allowed: /api/staff-login/
+WARNING 2025-07-14 23:10:48,461 basehttp 5108 8256 "GET /api/staff-login/ HTTP/1.1" 405 40
+WARNING 2025-07-14 23:11:03,354 log 5108 8660 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 23:11:03,358 basehttp 5108 8660 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-14 23:11:04,423 log 5108 8660 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 23:11:04,424 basehttp 5108 8660 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-14 23:11:08,221 log 5108 8660 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-14 23:11:08,229 basehttp 5108 8660 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2463
+WARNING 2025-07-14 23:11:15,702 log 5108 12040 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-14 23:11:15,705 basehttp 5108 12040 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-14 23:11:15,770 log 5108 12040 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-14 23:11:15,771 basehttp 5108 12040 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2463
+INFO 2025-07-14 23:22:03,137 basehttp 5108 12120 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-07-16 21:00:09,550 autoreload 4504 5156 Watching for file changes with StatReloader
+WARNING 2025-07-16 21:00:15,897 log 4504 13240 Not Found: /
+WARNING 2025-07-16 21:00:15,899 basehttp 4504 13240 "GET / HTTP/1.1" 404 2301
+WARNING 2025-07-16 21:00:16,137 log 4504 13240 Not Found: /favicon.ico
+WARNING 2025-07-16 21:00:16,138 basehttp 4504 13240 "GET /favicon.ico HTTP/1.1" 404 2352
+WARNING 2025-07-16 21:00:21,978 log 4504 13240 Method Not Allowed: /api/student-admission/
+WARNING 2025-07-16 21:00:21,979 basehttp 4504 13240 "GET /api/student-admission/ HTTP/1.1" 405 40
+WARNING 2025-07-16 21:00:27,823 log 4504 13240 Method Not Allowed: /api/staff-login/
+WARNING 2025-07-16 21:00:27,824 basehttp 4504 13240 "GET /api/staff-login/ HTTP/1.1" 405 40
+INFO 2025-07-16 21:51:44,998 autoreload 4504 5156 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:51:46,090 autoreload 11480 6360 Watching for file changes with StatReloader
+INFO 2025-07-16 21:51:53,255 autoreload 11480 6360 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:51:54,395 autoreload 6472 11692 Watching for file changes with StatReloader
+INFO 2025-07-16 21:51:57,176 autoreload 6472 11692 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:51:57,890 autoreload 8568 11548 Watching for file changes with StatReloader
+INFO 2025-07-16 21:52:20,080 autoreload 8568 11548 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:52:21,182 autoreload 3680 8544 Watching for file changes with StatReloader
+INFO 2025-07-16 21:52:42,396 autoreload 3680 8544 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:52:43,219 autoreload 10160 4596 Watching for file changes with StatReloader
+INFO 2025-07-16 21:53:40,759 autoreload 10160 4596 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:53:41,644 autoreload 7012 8716 Watching for file changes with StatReloader
+INFO 2025-07-16 21:54:46,764 autoreload 7012 8716 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:54:47,595 autoreload 3780 7920 Watching for file changes with StatReloader
+INFO 2025-07-16 21:55:57,150 autoreload 3780 7920 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 21:55:58,062 autoreload 4936 6268 Watching for file changes with StatReloader
+INFO 2025-07-16 22:07:40,807 autoreload 4936 6268 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:07:41,884 autoreload 12424 11364 Watching for file changes with StatReloader
+INFO 2025-07-16 22:07:55,555 autoreload 12424 11364 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:07:56,507 autoreload 13732 3736 Watching for file changes with StatReloader
+INFO 2025-07-16 22:08:15,894 autoreload 13732 3736 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:08:16,730 autoreload 2264 13544 Watching for file changes with StatReloader
+INFO 2025-07-16 22:10:12,171 autoreload 2264 13544 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:10:13,143 autoreload 14160 13276 Watching for file changes with StatReloader
+INFO 2025-07-16 22:10:21,976 autoreload 14160 13276 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:10:23,008 autoreload 12536 13420 Watching for file changes with StatReloader
+INFO 2025-07-16 22:10:41,211 autoreload 12536 13420 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:10:42,050 autoreload 8076 4768 Watching for file changes with StatReloader
+INFO 2025-07-16 22:11:07,849 autoreload 8076 4768 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:11:08,747 autoreload 4104 12800 Watching for file changes with StatReloader
+INFO 2025-07-16 22:12:09,461 autoreload 4104 12800 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:12:10,265 autoreload 5276 68 Watching for file changes with StatReloader
+INFO 2025-07-16 22:12:14,039 autoreload 5276 68 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:12:14,777 autoreload 3464 7300 Watching for file changes with StatReloader
+INFO 2025-07-16 22:12:21,008 autoreload 3464 7300 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:12:21,932 autoreload 6108 6992 Watching for file changes with StatReloader
+INFO 2025-07-16 22:12:32,201 autoreload 6108 6992 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:12:32,985 autoreload 7480 13232 Watching for file changes with StatReloader
+INFO 2025-07-16 22:13:59,010 autoreload 7480 13232 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:13:59,842 autoreload 2372 11932 Watching for file changes with StatReloader
+INFO 2025-07-16 22:15:28,618 autoreload 2372 11932 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:15:29,396 autoreload 10940 12868 Watching for file changes with StatReloader
+INFO 2025-07-16 22:15:32,549 autoreload 10940 12868 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:15:33,422 autoreload 1104 10212 Watching for file changes with StatReloader
+INFO 2025-07-16 22:15:38,869 autoreload 1104 10212 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:15:40,013 autoreload 10932 11416 Watching for file changes with StatReloader
+INFO 2025-07-16 22:15:45,144 autoreload 10932 11416 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:15:46,029 autoreload 2148 12320 Watching for file changes with StatReloader
+INFO 2025-07-16 22:15:49,041 autoreload 2148 12320 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:15:49,850 autoreload 12752 4720 Watching for file changes with StatReloader
+INFO 2025-07-16 22:19:03,145 autoreload 12752 4720 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:19:04,245 autoreload 4664 13212 Watching for file changes with StatReloader
+INFO 2025-07-16 22:19:10,281 autoreload 4664 13212 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-16 22:19:11,471 autoreload 11684 6120 Watching for file changes with StatReloader
+INFO 2025-07-28 19:00:01,871 autoreload 14812 14352 Watching for file changes with StatReloader
+WARNING 2025-07-28 19:00:05,041 log 14812 14772 Not Found: /
+WARNING 2025-07-28 19:00:05,043 basehttp 14812 14772 "GET / HTTP/1.1" 404 2301
+WARNING 2025-07-28 19:00:05,300 log 14812 14772 Not Found: /favicon.ico
+WARNING 2025-07-28 19:00:05,301 basehttp 14812 14772 "GET /favicon.ico HTTP/1.1" 404 2352
+INFO 2025-07-28 19:00:30,075 basehttp 14812 13084 "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+INFO 2025-07-28 19:00:32,717 basehttp 14812 13084 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-07-28 19:23:39,635 autoreload 14812 14352 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-28 19:23:40,533 autoreload 7340 14808 Watching for file changes with StatReloader
+INFO 2025-07-28 19:23:56,038 autoreload 7340 14808 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-28 19:23:56,967 autoreload 3320 1264 Watching for file changes with StatReloader
+INFO 2025-07-28 19:23:59,782 autoreload 3320 1264 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-07-28 19:24:00,531 autoreload 12504 13584 Watching for file changes with StatReloader
+INFO 2025-07-30 10:55:42,978 autoreload 1284 3812 Watching for file changes with StatReloader
+INFO 2025-07-30 21:12:27,918 autoreload 10780 6832 Watching for file changes with StatReloader
+INFO 2025-08-02 21:19:26,223 autoreload 10944 4856 Watching for file changes with StatReloader
+WARNING 2025-08-02 21:19:30,915 log 10944 11720 Not Found: /
+WARNING 2025-08-02 21:19:30,917 basehttp 10944 11720 "GET / HTTP/1.1" 404 2301
+WARNING 2025-08-02 21:19:31,119 log 10944 11720 Not Found: /favicon.ico
+WARNING 2025-08-02 21:19:31,120 basehttp 10944 11720 "GET /favicon.ico HTTP/1.1" 404 2352
+INFO 2025-08-02 21:20:05,162 basehttp 10944 6996 "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+INFO 2025-08-02 21:20:06,580 basehttp 10944 6996 "POST /api/staff-login/ HTTP/1.1" 200 133
+WARNING 2025-08-02 21:22:01,319 log 10944 13376 Unauthorized: /api/staff-login/
+WARNING 2025-08-02 21:22:01,320 basehttp 10944 13376 "POST /api/staff-login/ HTTP/1.1" 401 31
+INFO 2025-08-02 21:22:12,498 basehttp 10944 2128 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 20:46:46,424 autoreload 13148 12456 Watching for file changes with StatReloader
+INFO 2025-08-04 20:47:44,524 autoreload 13148 12456 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 20:47:45,363 autoreload 10964 9380 Watching for file changes with StatReloader
+INFO 2025-08-04 20:51:41,053 autoreload 10964 9380 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-08-04 20:51:41,908 autoreload 5828 4008 Watching for file changes with StatReloader
+WARNING 2025-08-04 20:52:22,649 log 5828 8128 Not Found: /
+WARNING 2025-08-04 20:52:22,650 basehttp 5828 8128 "GET / HTTP/1.1" 404 2301
+WARNING 2025-08-04 20:52:22,840 log 5828 8128 Not Found: /favicon.ico
+WARNING 2025-08-04 20:52:22,841 basehttp 5828 8128 "GET /favicon.ico HTTP/1.1" 404 2352
+INFO 2025-08-04 20:52:43,071 basehttp 5828 8128 "GET /api/staff-login HTTP/1.1" 301 0
+WARNING 2025-08-04 20:52:43,079 log 5828 8140 Method Not Allowed: /api/staff-login/
+WARNING 2025-08-04 20:52:43,080 basehttp 5828 8140 "GET /api/staff-login/ HTTP/1.1" 405 40
+WARNING 2025-08-04 20:53:09,983 log 5828 8140 Not Found: /api/staff/<int:1>/applications/
+WARNING 2025-08-04 20:53:09,984 basehttp 5828 8140 "GET /api/staff/%3Cint:1%3E/applications/ HTTP/1.1" 404 3135
+WARNING 2025-08-04 20:53:20,743 log 5828 8140 Not Found: /api/staff/<int:staff_id>/applications/
+WARNING 2025-08-04 20:53:20,743 basehttp 5828 8140 "GET /api/staff/%3Cint:staff_id%3E/applications/ HTTP/1.1" 404 3156
+WARNING 2025-08-04 20:54:40,442 log 5828 8140 Forbidden: /api/staff/1/applications/
+WARNING 2025-08-04 20:54:40,445 basehttp 5828 8140 "GET /api/staff/1/applications/ HTTP/1.1" 403 58
+INFO 2025-08-04 20:57:57,445 autoreload 5828 4008 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 20:57:58,303 autoreload 11336 12756 Watching for file changes with StatReloader
+INFO 2025-08-04 20:58:02,169 autoreload 11336 12756 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 20:58:02,924 autoreload 5644 11328 Watching for file changes with StatReloader
+INFO 2025-08-04 21:06:47,402 basehttp 5644 11400 "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+INFO 2025-08-04 21:06:48,745 basehttp 5644 11400 "POST /api/staff-login/ HTTP/1.1" 200 133
+WARNING 2025-08-04 21:06:52,101 log 5644 10584 Forbidden: /api/staff/1/applications/
+WARNING 2025-08-04 21:06:52,103 basehttp 5644 10584 "GET /api/staff/1/applications/ HTTP/1.1" 403 58
+WARNING 2025-08-04 21:06:53,388 log 5644 10584 Forbidden: /api/staff/1/applications/
+WARNING 2025-08-04 21:06:53,389 basehttp 5644 10584 "GET /api/staff/1/applications/ HTTP/1.1" 403 58
+WARNING 2025-08-04 21:06:53,600 log 5644 10584 Forbidden: /api/staff/1/applications/
+WARNING 2025-08-04 21:06:53,600 basehttp 5644 10584 "GET /api/staff/1/applications/ HTTP/1.1" 403 58
+WARNING 2025-08-04 21:06:54,251 log 5644 10584 Forbidden: /api/staff/1/applications/
+WARNING 2025-08-04 21:06:54,251 basehttp 5644 10584 "GET /api/staff/1/applications/ HTTP/1.1" 403 58
+WARNING 2025-08-04 21:06:54,467 log 5644 10584 Forbidden: /api/staff/1/applications/
+WARNING 2025-08-04 21:06:54,468 basehttp 5644 10584 "GET /api/staff/1/applications/ HTTP/1.1" 403 58
+INFO 2025-08-04 21:07:35,567 basehttp 5644 1928 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 21:17:59,339 basehttp 5644 2876 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 21:21:15,143 basehttp 5644 7824 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 21:39:22,337 autoreload 5644 11328 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 21:39:23,246 autoreload 9324 13092 Watching for file changes with StatReloader
+INFO 2025-08-04 21:39:30,349 autoreload 9324 13092 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 21:39:31,231 autoreload 13212 5792 Watching for file changes with StatReloader
+INFO 2025-08-04 21:39:36,562 autoreload 13212 5792 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 21:39:37,372 autoreload 1060 8508 Watching for file changes with StatReloader
+INFO 2025-08-04 21:41:08,351 autoreload 1060 8508 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 21:41:09,193 autoreload 5156 6312 Watching for file changes with StatReloader
+INFO 2025-08-04 21:41:13,194 autoreload 5156 6312 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-04 21:41:13,986 autoreload 7548 11120 Watching for file changes with StatReloader
+INFO 2025-08-04 21:42:01,549 autoreload 7548 11120 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-08-04 21:42:02,506 autoreload 7128 708 Watching for file changes with StatReloader
+INFO 2025-08-04 21:42:18,312 autoreload 7128 708 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-08-04 21:42:19,068 autoreload 7484 9080 Watching for file changes with StatReloader
+INFO 2025-08-04 21:42:27,429 autoreload 7484 9080 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-08-04 21:42:28,251 autoreload 9596 8460 Watching for file changes with StatReloader
+INFO 2025-08-04 21:42:38,952 autoreload 9596 8460 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-08-04 21:42:39,787 autoreload 5668 2868 Watching for file changes with StatReloader
+INFO 2025-08-04 21:47:06,859 autoreload 5668 2868 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 21:47:07,701 autoreload 7528 12500 Watching for file changes with StatReloader
+INFO 2025-08-04 21:55:13,229 basehttp 7528 8008 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 22:08:35,159 autoreload 7528 12500 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:08:35,921 autoreload 9620 9552 Watching for file changes with StatReloader
+INFO 2025-08-04 22:08:37,846 autoreload 9620 9552 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:08:38,613 autoreload 9944 3804 Watching for file changes with StatReloader
+INFO 2025-08-04 22:12:25,313 autoreload 9944 3804 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:12:26,388 autoreload 9756 3280 Watching for file changes with StatReloader
+INFO 2025-08-04 22:13:25,749 autoreload 9756 3280 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-04 22:13:26,542 autoreload 5024 10668 Watching for file changes with StatReloader
+INFO 2025-08-04 22:14:23,558 basehttp 5024 1728 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 22:18:04,800 basehttp 5024 8460 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 22:24:12,174 basehttp 5024 3808 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-04 22:50:43,987 autoreload 5024 10668 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:50:45,041 autoreload 13236 3356 Watching for file changes with StatReloader
+INFO 2025-08-04 22:50:47,191 autoreload 13236 3356 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:50:48,066 autoreload 12744 8944 Watching for file changes with StatReloader
+ERROR 2025-08-04 22:52:18,543 log 12744 3456 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 60, in post
+    refresh = RefreshToken.for_user(staff.user)
+                                    ^^^^^^^^^^
+AttributeError: 'Staff' object has no attribute 'user'
+ERROR 2025-08-04 22:52:18,553 basehttp 12744 3456 "POST /api/staff-login/ HTTP/1.1" 500 102811
+WARNING 2025-08-04 22:52:23,241 log 12744 11372 Not Found: /api/staff/1/applications/
+WARNING 2025-08-04 22:52:23,242 basehttp 12744 11372 "GET /api/staff/1/applications/ HTTP/1.1" 404 3734
+WARNING 2025-08-04 22:52:24,189 log 12744 11372 Not Found: /api/staff/1/applications/
+WARNING 2025-08-04 22:52:24,190 basehttp 12744 11372 "GET /api/staff/1/applications/ HTTP/1.1" 404 3734
+WARNING 2025-08-04 22:52:24,606 log 12744 11372 Not Found: /api/staff/1/applications/
+WARNING 2025-08-04 22:52:24,607 basehttp 12744 11372 "GET /api/staff/1/applications/ HTTP/1.1" 404 3734
+INFO 2025-08-04 22:52:46,797 autoreload 12744 8944 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-08-04 22:52:47,764 autoreload 8244 8592 Watching for file changes with StatReloader
+WARNING 2025-08-04 22:52:50,267 log 8244 12216 Not Found: /
+WARNING 2025-08-04 22:52:50,268 basehttp 8244 12216 "GET / HTTP/1.1" 404 2663
+ERROR 2025-08-04 22:53:13,842 log 8244 10688 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 60, in post
+    refresh = RefreshToken.for_user(staff.user)
+                                    ^^^^^^^^^^
+AttributeError: 'Staff' object has no attribute 'user'
+ERROR 2025-08-04 22:53:13,851 basehttp 8244 10688 "POST /api/staff-login/ HTTP/1.1" 500 102811
+WARNING 2025-08-04 22:53:49,268 log 8244 6136 Unauthorized: /api/staff-login/
+WARNING 2025-08-04 22:53:49,269 basehttp 8244 6136 "POST /api/staff-login/ HTTP/1.1" 401 31
+ERROR 2025-08-04 22:53:57,953 log 8244 11508 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 60, in post
+    refresh = RefreshToken.for_user(staff.user)
+                                    ^^^^^^^^^^
+AttributeError: 'Staff' object has no attribute 'user'
+ERROR 2025-08-04 22:53:57,959 basehttp 8244 11508 "POST /api/staff-login/ HTTP/1.1" 500 102831
+INFO 2025-08-04 22:54:59,207 autoreload 8244 8592 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-08-04 22:55:00,185 autoreload 12636 3084 Watching for file changes with StatReloader
+INFO 2025-08-04 22:55:17,958 autoreload 12636 3084 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:55:19,227 autoreload 7348 3428 Watching for file changes with StatReloader
+INFO 2025-08-04 22:55:21,550 autoreload 7348 3428 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 22:55:22,615 autoreload 12540 516 Watching for file changes with StatReloader
+INFO 2025-08-04 22:55:32,393 autoreload 12540 516 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-08-04 22:55:33,341 autoreload 13252 8572 Watching for file changes with StatReloader
+INFO 2025-08-04 22:58:01,130 autoreload 3492 12108 Watching for file changes with StatReloader
+ERROR 2025-08-04 22:58:35,566 log 3492 12904 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 50, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-04 22:58:35,602 basehttp 3492 12904 "POST /api/staff-login/ HTTP/1.1" 500 167670
+INFO 2025-08-04 23:02:45,595 autoreload 3492 12108 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-08-04 23:02:46,741 autoreload 2604 11068 Watching for file changes with StatReloader
+INFO 2025-08-04 23:04:10,445 autoreload 2604 11068 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 23:04:11,581 autoreload 8152 4820 Watching for file changes with StatReloader
+INFO 2025-08-04 23:04:23,788 autoreload 8152 4820 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-08-04 23:04:24,748 autoreload 984 9484 Watching for file changes with StatReloader
+INFO 2025-08-04 23:05:43,434 autoreload 3384 6796 Watching for file changes with StatReloader
+WARNING 2025-08-04 23:05:51,465 log 3384 12888 Not Found: /
+WARNING 2025-08-04 23:05:51,466 basehttp 3384 12888 "GET / HTTP/1.1" 404 2663
+ERROR 2025-08-04 23:06:20,924 log 3384 3760 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 51, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-04 23:06:20,948 basehttp 3384 3760 "POST /api/staff-login/ HTTP/1.1" 500 167670
+WARNING 2025-08-04 23:06:45,363 log 3384 8496 Method Not Allowed: /api/staff-login/
+WARNING 2025-08-04 23:06:45,364 basehttp 3384 8496 "GET /api/staff-login/ HTTP/1.1" 405 40
+WARNING 2025-08-04 23:06:45,533 log 3384 8496 Not Found: /favicon.ico
+WARNING 2025-08-04 23:06:45,534 basehttp 3384 8496 "GET /favicon.ico HTTP/1.1" 404 2714
+INFO 2025-08-04 23:06:54,233 basehttp 3384 9892 "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+ERROR 2025-08-04 23:06:54,367 log 3384 9892 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 51, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-04 23:06:54,389 basehttp 3384 9892 "POST /api/staff-login/ HTTP/1.1" 500 167690
+ERROR 2025-08-04 23:06:56,773 log 3384 9892 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 51, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-04 23:06:56,792 basehttp 3384 9892 "POST /api/staff-login/ HTTP/1.1" 500 167690
+INFO 2025-08-04 23:08:55,211 autoreload 3384 6796 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-04 23:08:56,121 autoreload 7008 1260 Watching for file changes with StatReloader
+INFO 2025-08-04 23:09:12,247 autoreload 7008 1260 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-04 23:09:13,092 autoreload 10232 12224 Watching for file changes with StatReloader
+INFO 2025-08-04 23:09:18,409 autoreload 10232 12224 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-04 23:09:19,425 autoreload 7500 2916 Watching for file changes with StatReloader
+INFO 2025-08-04 23:09:37,644 autoreload 7500 2916 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-04 23:09:38,390 autoreload 712 9120 Watching for file changes with StatReloader
+INFO 2025-08-04 23:09:56,472 autoreload 712 9120 C:\Users\manoj\Desktop\AMS\backend\app\urls.py changed, reloading.
+INFO 2025-08-04 23:09:57,494 autoreload 7656 10164 Watching for file changes with StatReloader
+INFO 2025-08-04 23:10:14,730 autoreload 7656 10164 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-08-04 23:10:15,670 autoreload 12828 7284 Watching for file changes with StatReloader
+ERROR 2025-08-04 23:11:14,590 log 12828 10408 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 47, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-04 23:11:14,624 basehttp 12828 10408 "POST /api/staff-login/ HTTP/1.1" 500 167705
+INFO 2025-08-05 08:37:07,312 autoreload 12708 12712 Watching for file changes with StatReloader
+WARNING 2025-08-05 08:37:16,307 log 12708 12884 Not Found: /
+WARNING 2025-08-05 08:37:16,308 basehttp 12708 12884 "GET / HTTP/1.1" 404 2663
+WARNING 2025-08-05 08:37:16,508 log 12708 12884 Not Found: /favicon.ico
+WARNING 2025-08-05 08:37:16,509 basehttp 12708 12884 "GET /favicon.ico HTTP/1.1" 404 2714
+INFO 2025-08-05 08:37:43,798 basehttp 12708 12884 "GET /api/student-admission HTTP/1.1" 301 0
+WARNING 2025-08-05 08:37:43,806 log 12708 12880 Method Not Allowed: /api/student-admission/
+WARNING 2025-08-05 08:37:43,808 basehttp 12708 12880 "GET /api/student-admission/ HTTP/1.1" 405 40
+INFO 2025-08-05 08:38:48,721 basehttp 12708 6192 "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+ERROR 2025-08-05 08:38:49,415 log 12708 6192 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 47, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-05 08:38:49,463 basehttp 12708 6192 "POST /api/staff-login/ HTTP/1.1" 500 167685
+WARNING 2025-08-05 08:39:13,650 log 12708 13176 Not Found: /
+WARNING 2025-08-05 08:39:13,654 basehttp 12708 13176 "GET / HTTP/1.1" 404 2663
+WARNING 2025-08-05 08:39:14,163 log 12708 13176 Not Found: /favicon.ico
+WARNING 2025-08-05 08:39:14,164 basehttp 12708 13176 "GET /favicon.ico HTTP/1.1" 404 2714
+ERROR 2025-08-05 08:39:23,957 log 12708 6192 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 47, in post
+    staff = Staff.objects.get(email=email)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 629, in get
+    num = len(clone)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 366, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 1949, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1623, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: column staff.user_id does not exist
+LINE 1: ...ive", "staff"."created_at", "staff"."updated_at", "staff"."u...
+                                                             ^
+
+ERROR 2025-08-05 08:39:23,993 basehttp 12708 6192 "POST /api/staff-login/ HTTP/1.1" 500 167685
+INFO 2025-08-05 08:49:24,522 autoreload 12708 12712 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-08-05 08:49:25,434 autoreload 6936 9116 Watching for file changes with StatReloader
+INFO 2025-08-05 08:49:30,585 autoreload 6936 9116 C:\Users\manoj\Desktop\AMS\backend\api\models.py changed, reloading.
+INFO 2025-08-05 08:49:31,485 autoreload 2488 6876 Watching for file changes with StatReloader
+INFO 2025-08-05 08:51:37,712 autoreload 12504 7196 Watching for file changes with StatReloader
+INFO 2025-08-05 08:52:06,694 basehttp 12504 11832 "POST /api/staff-login/ HTTP/1.1" 200 133
+INFO 2025-08-05 08:58:08,711 autoreload 12504 7196 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 08:58:09,527 autoreload 8532 8120 Watching for file changes with StatReloader
+INFO 2025-08-05 08:58:58,646 autoreload 8532 8120 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 08:58:59,472 autoreload 9108 9104 Watching for file changes with StatReloader
+INFO 2025-08-05 09:01:11,673 autoreload 9108 9104 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:01:12,491 autoreload 3008 2956 Watching for file changes with StatReloader
+INFO 2025-08-05 09:01:20,638 autoreload 3008 2956 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:01:21,425 autoreload 9380 3172 Watching for file changes with StatReloader
+INFO 2025-08-05 09:01:42,805 autoreload 9380 3172 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:01:43,749 autoreload 13784 13004 Watching for file changes with StatReloader
+INFO 2025-08-05 09:01:48,627 autoreload 13784 13004 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:01:49,463 autoreload 4108 4100 Watching for file changes with StatReloader
+INFO 2025-08-05 09:02:12,904 autoreload 4108 4100 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:02:13,723 autoreload 13276 452 Watching for file changes with StatReloader
+INFO 2025-08-05 09:02:15,286 autoreload 13276 452 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:02:16,057 autoreload 5148 8040 Watching for file changes with StatReloader
+INFO 2025-08-05 09:02:19,820 autoreload 5148 8040 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:02:20,783 autoreload 8472 1516 Watching for file changes with StatReloader
+INFO 2025-08-05 09:02:23,853 autoreload 8472 1516 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:02:25,048 autoreload 2224 1256 Watching for file changes with StatReloader
+INFO 2025-08-05 09:11:17,437 autoreload 2224 1256 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 09:11:18,292 autoreload 6740 1392 Watching for file changes with StatReloader
+INFO 2025-08-05 09:13:22,952 autoreload 6740 1392 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 09:13:24,159 autoreload 3960 10028 Watching for file changes with StatReloader
+INFO 2025-08-05 09:18:42,947 autoreload 3960 10028 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 09:18:44,453 autoreload 14024 2800 Watching for file changes with StatReloader
+INFO 2025-08-05 09:19:00,996 autoreload 14024 2800 C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 09:19:02,053 autoreload 7708 1156 Watching for file changes with StatReloader
+INFO 2025-08-05 09:19:33,728 autoreload 7708 1156 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:19:34,625 autoreload 9580 12320 Watching for file changes with StatReloader
+INFO 2025-08-05 09:28:17,608 autoreload 9580 12320 C:\Users\manoj\Desktop\AMS\backend\api\serializers.py changed, reloading.
+INFO 2025-08-05 09:28:18,668 autoreload 12928 5716 Watching for file changes with StatReloader
+INFO 2025-08-05 09:29:46,914 autoreload 9472 2348 Watching for file changes with StatReloader
+WARNING 2025-08-05 09:30:16,151 log 9472 1956 Unauthorized: /api/staff-login/
+WARNING 2025-08-05 09:30:16,152 basehttp 9472 1956 "POST /api/staff-login/ HTTP/1.1" 401 31
+ERROR 2025-08-05 09:30:28,281 log 9472 308 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 87, in post
+    tokens = get_tokens_for_staff(staff)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 38, in get_tokens_for_staff
+    refresh = RefreshToken.for_user(staff)  # This is the correct way
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 344, in for_user
+    OutstandingToken.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        user=user,
+        ^^^^^^^^^^
+    ...<3 lines>...
+        expires_at=datetime_from_epoch(exp),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\query.py", line 661, in create
+    obj = self.model(**kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\base.py", line 545, in __init__
+    _setattr(self, field.name, rel_obj)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 291, in __set__
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Cannot assign "<Staff: Staff 1 (BIM, BBA)>": "OutstandingToken.user" must be a "User" instance.
+ERROR 2025-08-05 09:30:28,295 basehttp 9472 308 "POST /api/staff-login/ HTTP/1.1" 500 133389
+INFO 2025-08-05 09:35:32,087 autoreload 9472 2348 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 09:35:33,139 autoreload 10028 2492 Watching for file changes with StatReloader
+INFO 2025-08-05 09:36:03,743 autoreload 10028 2492 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:36:56,487 autoreload 9596 13540 Watching for file changes with StatReloader
+ERROR 2025-08-05 09:38:04,078 log 9596 2836 Internal Server Error: /api/staff-login/
+Traceback (most recent call last):
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 116, in post
+    tokens = get_tokens_for_staff(staff)
+  File "C:\Users\manoj\Desktop\AMS\backend\api\views.py", line 56, in get_tokens_for_staff
+    'refresh': str(refresh),
+               ~~~^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 106, in __str__
+    return self.get_token_backend().encode(self.payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\rest_framework_simplejwt\backends.py", line 139, in encode
+    token = jwt.encode(
+        jwt_payload,
+    ...<2 lines>...
+        json_encoder=self.json_encoder,
+    )
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\jwt\api_jwt.py", line 78, in encode
+    return api_jws.encode(
+           ~~~~~~~~~~~~~~^
+        json_payload,
+        ^^^^^^^^^^^^^
+    ...<4 lines>...
+        sort_headers=sort_headers,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\jwt\api_jws.py", line 170, in encode
+    key = alg_obj.prepare_key(key)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\jwt\algorithms.py", line 256, in prepare_key
+    key_bytes = force_bytes(key)
+  File "C:\Users\manoj\Desktop\AMS\backend\venv\Lib\site-packages\jwt\utils.py", line 22, in force_bytes
+    raise TypeError("Expected a string value")
+TypeError: Expected a string value
+ERROR 2025-08-05 09:38:04,093 basehttp 9596 2836 "POST /api/staff-login/ HTTP/1.1" 500 137283
+INFO 2025-08-05 09:40:15,659 autoreload 9596 13540 C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 09:40:16,916 autoreload 3224 4968 Watching for file changes with StatReloader
+INFO 2025-08-05 09:42:05,368 autoreload 3224 4968 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:42:06,685 autoreload 5484 8464 Watching for file changes with StatReloader
+INFO 2025-08-05 09:42:13,256 autoreload 5484 8464 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:42:14,328 autoreload 8496 3008 Watching for file changes with StatReloader
+INFO 2025-08-05 09:42:26,626 autoreload 8496 3008 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:42:27,974 autoreload 12932 1116 Watching for file changes with StatReloader
+INFO 2025-08-05 09:43:52,584 autoreload 12932 1116 C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:43:53,551 autoreload Watching for file changes with StatReloader
+INFO 2025-08-05 09:43:55,483 autoreload C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
+INFO 2025-08-05 09:43:56,411 autoreload Watching for file changes with StatReloader
+INFO 2025-08-05 09:44:19,337 views Login attempt for email: staff1@gmail.com
+INFO 2025-08-05 09:44:19,421 views Staff found: Staff 1
+INFO 2025-08-05 09:44:20,705 views Successful login for staff: Staff 1
+INFO 2025-08-05 09:44:20,714 basehttp "POST /api/staff-login/ HTTP/1.1" 200 1685
+INFO 2025-08-05 09:44:58,021 views Login attempt for email: staff1@gmail.com
+INFO 2025-08-05 09:44:58,118 views Staff found: Staff 1
+INFO 2025-08-05 09:44:59,474 views Successful login for staff: Staff 1
+INFO 2025-08-05 09:44:59,476 basehttp "POST /api/staff-login/ HTTP/1.1" 200 1685
+INFO 2025-08-05 19:21:04,545 autoreload Watching for file changes with StatReloader
+INFO 2025-08-05 19:22:00,205 basehttp "OPTIONS /api/staff-login/ HTTP/1.1" 200 0
+INFO 2025-08-05 19:22:00,214 views Login attempt for email: staff2@gmail.com
+INFO 2025-08-05 19:22:00,316 views Staff found: Staff 2
+INFO 2025-08-05 19:22:02,804 views Successful login for staff: Staff 2
+INFO 2025-08-05 19:22:02,818 basehttp "POST /api/staff-login/ HTTP/1.1" 200 1695
+INFO 2025-08-05 19:29:18,397 basehttp "OPTIONS /api/staff/dashboard/ HTTP/1.1" 200 0
+INFO 2025-08-05 19:29:18,398 basehttp "OPTIONS /api/staff/dashboard/ HTTP/1.1" 200 0
+INFO 2025-08-05 19:29:18,399 basehttp "OPTIONS /api/staff/applications/ HTTP/1.1" 200 0
+INFO 2025-08-05 19:29:18,399 basehttp "OPTIONS /api/staff/applications/ HTTP/1.1" 200 0
+WARNING 2025-08-05 19:29:18,427 log Unauthorized: /api/staff/applications/
+WARNING 2025-08-05 19:29:18,427 log Not Found: /api/staff/dashboard/
+WARNING 2025-08-05 19:29:18,428 basehttp "GET /api/staff/applications/ HTTP/1.1" 401 58
+WARNING 2025-08-05 19:29:18,429 basehttp "GET /api/staff/dashboard/ HTTP/1.1" 404 4556
+WARNING 2025-08-05 19:29:18,432 log Unauthorized: /api/staff/applications/
+WARNING 2025-08-05 19:29:18,443 basehttp "GET /api/staff/applications/ HTTP/1.1" 401 58
+WARNING 2025-08-05 19:29:18,446 log Not Found: /api/staff/dashboard/
+WARNING 2025-08-05 19:29:18,447 basehttp "GET /api/staff/dashboard/ HTTP/1.1" 404 4556
+INFO 2025-08-05 19:29:37,559 views Login attempt for email: staff1@gmail.com
+INFO 2025-08-05 19:29:37,642 views Staff found: Staff 1
+INFO 2025-08-05 19:29:39,926 views Successful login for staff: Staff 1
+INFO 2025-08-05 19:29:39,929 basehttp "POST /api/staff-login/ HTTP/1.1" 200 1685
+WARNING 2025-08-05 19:29:43,005 log Unauthorized: /api/staff/applications/
+WARNING 2025-08-05 19:29:43,016 log Not Found: /api/staff/dashboard/
+WARNING 2025-08-05 19:29:43,017 basehttp "GET /api/staff/applications/ HTTP/1.1" 401 58
+WARNING 2025-08-05 19:29:43,018 basehttp "GET /api/staff/dashboard/ HTTP/1.1" 404 4556
+WARNING 2025-08-05 19:29:43,021 log Unauthorized: /api/staff/applications/
+WARNING 2025-08-05 19:29:43,035 log Not Found: /api/staff/dashboard/
+WARNING 2025-08-05 19:29:43,036 basehttp "GET /api/staff/applications/ HTTP/1.1" 401 58
+WARNING 2025-08-05 19:29:43,038 basehttp "GET /api/staff/dashboard/ HTTP/1.1" 404 4556
+INFO 2025-08-05 19:36:43,377 autoreload C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 19:36:45,141 autoreload Watching for file changes with StatReloader
+INFO 2025-08-05 19:36:48,705 autoreload C:\Users\manoj\Desktop\AMS\backend\api\views.py changed, reloading.
+INFO 2025-08-05 19:36:50,748 autoreload Watching for file changes with StatReloader
+INFO 2025-08-05 19:37:05,844 autoreload C:\Users\manoj\Desktop\AMS\backend\api\urls.py changed, reloading.
+INFO 2025-08-05 19:37:07,421 autoreload Watching for file changes with StatReloader
+INFO 2025-08-05 19:38:18,063 autoreload C:\Users\manoj\Desktop\AMS\backend\app\settings.py changed, reloading.
